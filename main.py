@@ -33,6 +33,7 @@ loaded_piper_voices = {}
 enabled_silero_voice_map = {}
 enabled_piper_voice_map = {}
 active_voices_api_list = []
+default_voice_id = {}
 
 # --- Global variable for selected device ---
 selected_torch_device = torch.device('cpu') # Default to CPU, will be updated in startup
